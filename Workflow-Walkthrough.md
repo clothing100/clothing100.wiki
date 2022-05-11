@@ -11,6 +11,6 @@
 6. In the terminal after you push you will see there is a link to making a PR like this, and you can cmd-click that link to take to your the github page to make a PR. If that doesn't work you can also just go to github and it should say something like "changes made to xyz branch. Click here to make a pull request"
 <img width="648" alt="image" src="https://user-images.githubusercontent.com/20289620/167949537-e60fce31-1a71-4d8f-9b9d-58bd0465dca2.png">
 
-7. Fill out the description of what you did and add a screenshot from the app of your updates.
+7. Fill out the description of what you did and add a screenshot from the app of your updates. Title it as such `[Issue #] Issue Name`
 8. Add everyone as a reviewer and create the pull request (you can also make drafts if you aren't finished yet)
 9. Then after someone approves your changes you can merge them in!
